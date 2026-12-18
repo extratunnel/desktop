@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi)
+# Groups "Generate release notes" by label. Write the plain-language summary above the generated list
+# (template: oss/readme-art/GTM.md, section 6). If anything new leaves the device, say so every time.
+changelog:
+  exclude:
+    labels: [wontfix, duplicate, invalid]
+    authors: [dependabot]
+  categories:
+    - title: Protection
+      labels: [detector, missed, false-positive]
+    - title: New
+      labels: [enhancement]
+    - title: Fixes
+      labels: [bug]
+    - title: Translations and docs
+      labels: [i18n, docs, accessibility]
+    - title: Everything else
+      labels: ["*"]
