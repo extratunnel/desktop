@@ -59,11 +59,15 @@ Inter (app/extratunnel/web/assets/fonts/, app/extratunnel/web/security/fonts/)
   Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter). SIL Open Font License,
   Version 1.1. Licence text: OFL.txt next to each copy.
 
-Downloaded at first launch, not included here
----------------------------------------------
+Downloaded at run time, not included here or in the built apps
+--------------------------------------------------------------
 
-  Name models from Hugging Face, into the data folder: Xenova/bert-base-NER-uncased (MIT, from
-  dslim/bert-base-NER-uncased) and gravitee-io/bert-small-pii-detection (Apache License 2.0).
+  The name-model weights are not in this repository and not bundled into the installers. On first launch (or with
+  `python -m extratunnel.engine.detect.pull`) the app downloads them from Hugging Face into the data folder, and
+  each model repository's own licence applies to its files:
+    fast tier: gravitee-io/bert-small-pii-detection, Apache License 2.0, downloaded from that repository.
+    accurate tier: the ONNX conversion Xenova/bert-base-NER-uncased of dslim/bert-base-NER-uncased (MIT License).
+      The original repository has no ONNX file; the conversion repository states no licence of its own.
 
 Downloaded at build time (PyPI), not included here; bundled into the built apps
 -------------------------------------------------------------------------------

@@ -26,7 +26,7 @@ The gateway is a child of the app: it starts and stops with it, and restarts up 
 2. **Detect** (`app/extratunnel/engine/`). Exact rules confirm secrets and ID numbers by format, check digit or label. An optional on-device name model (ONNX, downloaded on first launch) finds names. The **protection level** decides which kinds are swapped: Essentials (the default: secrets, cards, ID numbers), Personal details, Business details, or Everything.
 3. **Seal.** Each value becomes a stand-in of the same shape, stable across a conversation, so the AI can still reason about it. When something was swapped, a short rulebook (the [placeholder language](placeholder-language.md)) is added to the request.
 4. **Stance** (`stance.py`). Observe sends requests as written and records what would have been sealed; Protect (the default) seals and never refuses; Enforce also refuses AI traffic that skips the gateway and requests that fail a check ([app/GUARD.md](../app/GUARD.md)).
-5. **Receipt** (`receipts.py`). A numbered, signed record with counts, kinds and hashes, never the values.
+5. **Receipt** (`receipts.py`). A numbered, signed record with counts, kinds and hashes, not the values.
 6. **Restore.** The answer, streamed or not, has the stand-ins swapped back for the real values before your tool sees it.
 
 Supported wire formats include the Anthropic Messages API, OpenAI Chat Completions and Responses, Gemini, and the OpenAI-compatible APIs of many other providers (`intercept/routes.py`).
