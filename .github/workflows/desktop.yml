@@ -1,0 +1,158 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi)
+# Builds the desktop app for macOS and Windows, runs the tests on both, starts each frozen app once with
+# nobody at the keyboard (start the gateway, /healthz, sign up, read the switch, quit), and keeps the installers.
+# app/tests/test_desktop_app.py checks the shape of this file: both systems, pytest, --smoke and the artifacts.
+name: Desktop app
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "desktop/**"
+      - "app/**"
+      - ".github/workflows/desktop.yml"
+  pull_request:
+    paths:
+      - "desktop/**"
+      - "app/**"
+      - ".github/workflows/desktop.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: desktop-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # The switch never touches the build machine: it works on a pretend one kept in a file.
+  EXTRATUNNEL_SWITCH_SYSTEM: sandbox
+
+jobs:
+  macos:
+    name: macOS (.dmg)
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      # The app bundles the browser extension, and its smoke test checks that it is there.
+      - name: Check out the browser extension
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: extratunnel/browser-extension
+          path: extension
+          persist-credentials: false
+      - name: Install
+        run: |
+          python -m venv app/.venv
+          app/.venv/bin/python -m pip install --upgrade pip
+          app/.venv/bin/python -m pip install -e "app[detector,mcp,dev,desktop]" pyyaml
+      - name: Tests
+        working-directory: app
+        run: .venv/bin/python -m pytest -q --deselect tests/test_guard_live.py
+      - name: Build the app and the disk image
+        run: sh desktop/build-macos.sh
+      - name: Start the frozen app once (smoke test)
+        env:
+          EXTRATUNNEL_HOME: ${{ runner.temp }}/et-home
+          EXTRATUNNEL_DESKTOP_LOGS: ${{ runner.temp }}/et-logs
+        run: desktop/dist/ExtraTunnel.app/Contents/MacOS/ExtraTunnel --smoke --port 18787 --out "$RUNNER_TEMP/smoke-macos.json"
+      - name: The copy inside the disk image is whole
+        run: |
+          mkdir -p "$RUNNER_TEMP/mnt"
+          hdiutil attach -nobrowse -readonly -mountpoint "$RUNNER_TEMP/mnt" desktop/dist/ExtraTunnel-*.dmg
+          codesign --verify --deep --strict "$RUNNER_TEMP/mnt/ExtraTunnel.app"
+          "$RUNNER_TEMP/mnt/ExtraTunnel.app/Contents/MacOS/ExtraTunnel" --version
+          hdiutil detach "$RUNNER_TEMP/mnt"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ExtraTunnel-macos
+          if-no-files-found: warn
+          retention-days: 14
+          path: |
+            desktop/dist/*.dmg
+            ${{ runner.temp }}/smoke-macos.json
+            ${{ runner.temp }}/et-logs
+
+  windows:
+    name: Windows (Setup.exe)
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      # The app bundles the browser extension, and its smoke test checks that it is there.
+      - name: Check out the browser extension
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: extratunnel/browser-extension
+          path: extension
+          persist-credentials: false
+      - name: Install
+        shell: pwsh
+        run: |
+          python -m venv app\.venv
+          app\.venv\Scripts\python -m pip install --upgrade pip
+          app\.venv\Scripts\python -m pip install -e "app[detector,mcp,dev,desktop]" pyyaml
+      - name: Tests
+        shell: pwsh
+        working-directory: app
+        run: .venv\Scripts\python -m pytest -q --deselect tests/test_guard_live.py
+      - name: Inno Setup
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup --no-progress -y }
+      - name: Build the program and the installer
+        shell: pwsh
+        run: powershell -ExecutionPolicy Bypass -File desktop\build-windows.ps1
+      - name: Start the frozen app once (smoke test)
+        shell: pwsh
+        env:
+          EXTRATUNNEL_HOME: ${{ runner.temp }}\et-home
+          EXTRATUNNEL_DESKTOP_LOGS: ${{ runner.temp }}\et-logs
+        run: |
+          # The app has no console, so it writes its result to a file and its exit code is read from the process.
+          $out = "$env:RUNNER_TEMP\smoke-windows.json"
+          $p = Start-Process -FilePath desktop\dist\ExtraTunnel\ExtraTunnel.exe -ArgumentList "--smoke", "--port", "18787", "--out", $out -Wait -PassThru
+          if (Test-Path $out) { Get-Content $out }
+          if ($p.ExitCode -ne 0) { throw "The smoke test failed with exit code $($p.ExitCode)." }
+          desktop\dist\ExtraTunnel\extratunnel-cli.exe --version
+      - name: Install, start the installed copy, uninstall
+        shell: pwsh
+        env:
+          EXTRATUNNEL_HOME: ${{ runner.temp }}\et-home-installed
+          EXTRATUNNEL_DESKTOP_LOGS: ${{ runner.temp }}\et-logs
+        run: |
+          $dir = "$env:RUNNER_TEMP\ExtraTunnel-installed"
+          $p = Start-Process -FilePath desktop\dist\ExtraTunnel-Setup.exe -ArgumentList "/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/DIR=$dir" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "The installer failed with exit code $($p.ExitCode)." }
+          $out = "$env:RUNNER_TEMP\smoke-windows-installed.json"
+          $p = Start-Process -FilePath "$dir\ExtraTunnel.exe" -ArgumentList "--smoke", "--port", "18797", "--out", $out -Wait -PassThru
+          if (Test-Path $out) { Get-Content $out }
+          if ($p.ExitCode -ne 0) { throw "The installed copy failed its smoke test." }
+          $p = Start-Process -FilePath "$dir\unins000.exe" -ArgumentList "/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "The uninstaller failed with exit code $($p.ExitCode)." }
+          Start-Sleep -Seconds 3
+          if (Test-Path "$dir\ExtraTunnel.exe") { throw "The program is still there after uninstalling." }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ExtraTunnel-windows
+          if-no-files-found: warn
+          retention-days: 14
+          path: |
+            desktop/dist/ExtraTunnel-Setup.exe
+            ${{ runner.temp }}/smoke-windows*.json
+            ${{ runner.temp }}/et-logs

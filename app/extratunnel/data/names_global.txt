@@ -1,0 +1,51 @@
+# A compact gazetteer of given names and surnames that are common worldwide but
+# missing from the bundled (mostly Western) lists. Compiled for this project from
+# general knowledge; one name per token, lowercase, ASCII or with diacritics.
+# It complements, and does not replace, the on-device name model.
+aarav aditya akash akshay amit amitabh anand ananya anil anjali ankit ankita anurag anushka aparna arjun arnav arun aruna
+ashok ashwin asha ayaan ayesha bhavna bhavesh chandra chetan deepa deepak deepika devika dhruv dinesh divya gaurav gauri
+geeta girish gopal harish harpreet harsha hemant indira ishaan ishita jagdish jaya jayesh jyoti kailash kamal kamala karan
+kartik kavita kavya keshav kiran kishore komal krishna kunal lakshmi lalit lata madhav madhuri mahesh manish manoj meena
+meenakshi meera mohit mukesh nandini naveen neeraj neha nikhil nilesh nisha nitin pankaj parth pooja prakash pranav prashant
+pratik preeti priya priyanka rahul rajat rajeev rajesh rajiv rakesh ramesh rashmi ravi rekha ritu rohan rohit roshni sachin
+sandeep sangeeta sanjay sanjeev sapna sarita satish saurabh seema shalini shankar shilpa shivani shreya shruti siddharth
+smita sneha sonali subhash sudha suman sumit sunil sunita suresh swati tanvi tarun tushar uday uma usha varun vasudha vijay
+vikas vikram vinay vinod vivek yash yogesh gurpreet manpreet jaspreet simran navjot balwinder sukhwinder
+agarwal aggarwal ahluwalia ahuja arora bajaj banerjee bansal basu bhatia bhatt bhattacharya chakraborty chatterjee chaudhary
+chauhan chopra choudhury dasgupta desai deshmukh deshpande dhillon dubey dutta gandhi ganguly ghosh goel gokhale gowda goyal
+grewal gupta hegde iyengar iyer jadhav jha joshi kapoor kaur khanna kohli krishnan kulkarni kumar mahajan malhotra mehta
+menon mishra mittal mukherjee nair nambiar narayanan pandey patel patil pillai prasad rajan raman ramachandran rao rastogi
+reddy saxena sengupta shah sharma shetty shukla sinha subramanian tiwari trivedi varma venkataraman verma yadav
+wei jing ming li na xiu ying yan fang lei jun hua qiang ping gang jian hong xin yu mei ling hui zhen bo tao chao feng
+zhang wang liu chen yang huang zhao wu zhou xu sun ma zhu hu guo lin luo liang song zheng xie tang deng xiao cao feng
+haruto yuto sota yuki hayato haruki ryusei koki sora riku hina yui sakura akira hiroshi takashi kenji kazuki daiki naoki
+aiko yuko keiko naoko emi mai rin miyu sato suzuki takahashi tanaka watanabe ito yamamoto nakamura kobayashi kato yoshida
+yamada sasaki yamaguchi matsumoto inoue kimura hayashi shimizu saito tanemura
+minjun seojun doyun jiwoo jihoon hyunwoo seoyeon jiyoon minseo hayoon jisoo kim lee park choi jung kang cho yoon jang lim
+nguyen tran pham hoang huynh phan vu vo dang bui do ngo duong ly anh minh thuy huong linh lan thanh tuan dung hieu
+mohammed muhammad mohamed ahmed ahmad ali omar umar yusuf youssef ibrahim hassan hussein khalid hamza bilal tariq mustafa
+abdullah abdul rahman karim rashid saeed salman imran farhan faisal zain zaid fatima aisha ayesha khadija maryam zainab
+noor nour layla leila amina hana sara yasmin rania salma huda khan sheikh siddiqui qureshi ansari malik chaudhry hussain
+haddad khoury nasser mansour saleh alfarsi almasri alsayed abbas farouk aziz hakim jaber darwish
+olusegun oluwaseun babajide chinedu emeka ifeanyi obinna nnamdi tunde femi kunle segun adebayo adewale okafor okonkwo
+eze nwosu olawale balogun chidinma ngozi chioma adaeze funmilayo folake kwame kofi kwesi yaw akosua ama abena mensah
+asante boateng owusu thabo sipho bongani themba nomsa zanele dlamini nkosi mokoena wanjiru njeri kamau mwangi otieno
+ochieng oyelaran adeyemi ogunleye
+jose juan luis carlos jorge pedro miguel alejandro diego fernando javier manuel rafael santiago mateo sebastian
+maria carmen ana lucia sofia valentina camila isabella guadalupe gabriela daniela mariana garcia rodriguez martinez
+hernandez lopez gonzalez perez sanchez ramirez torres flores rivera gomez diaz reyes morales cruz ortiz gutierrez chavez
+fernandez silva santos oliveira souza pereira costa ferreira almeida carvalho ribeiro mateus joao thiago
+jürgen günther björn søren lars sven jens anders mikael henrik niklas tobias matthias andreas stefan wolfgang heinz
+müller schmidt schneider fischer weber meyer wagner becker schulz hoffmann schäfer koch bauer richter klein wolf schröder
+neumann schwarz zimmermann lindqvist bergström johansson andersson karlsson nilsson eriksson larsson olsson persson
+svensson gustafsson østergaard nielsen jensen hansen pedersen
+françois benoît étienne jérôme thierry pascal laurent guillaume mathieu olivier lefèvre dubois moreau lefebvre leroy
+roux fournier girard bonnet dupont lambert fontaine rousseau
+matteo luca giovanni giuseppe antonio marco alessandro andrea francesco lorenzo rossi russo ferrari esposito bianchi
+romano colombo ricci marino greco bruno gallo conti deluca
+dmitri alexei aleksandr sergei ivan mikhail nikolai vladimir andrei pavel olga natalia tatiana svetlana ekaterina
+ivanov smirnov kuznetsov popov sokolov volkov petrov novak nowak kowalski kowalczyk wiśniewski wójcik kamiński
+lewandowski zieliński szymański agnieszka zofia katarzyna małgorzata ioana popescu ionescu rustam karimov
+mehmet mustafa ahmet emre burak yılmaz kaya demir çelik şahin yıldız öztürk aydın özdemir arslan
+papadopoulos georgiou dimitriou nikolaidis
+oyelaran tanemura lindqvist margaret tobias aiko

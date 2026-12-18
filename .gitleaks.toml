@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi)
+# gitleaks configuration. ExtraTunnel detects secrets, so its tests hold synthetic credential-shaped strings on
+# purpose. Only those fixture paths are allowlisted; everything else is scanned with the default rules.
+# Run: gitleaks dir --config .gitleaks.toml .
+title = "ExtraTunnel desktop"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Synthetic test and benchmark fixtures"
+paths = [
+  '''^app/tests/''',
+  '''^app/extratunnel/dongle\.py$''',
+]

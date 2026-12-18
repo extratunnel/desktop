@@ -1,0 +1,7 @@
+# Build output and intermediates. Run build-macos.sh or build-windows.ps1 to make them again.
+dist/
+build/
+icons/preview.png
+
+# Screenshots and run records from testing on one Mac (they show that computer's name)
+verification/

@@ -1,0 +1,54 @@
+{
+  "profile": "strict-agent",
+  "model": "haiku",
+  "smart_mode": "native",
+  "tasks": 4,
+  "correct": 3,
+  "tasks_with_leaks": 0,
+  "distinct_values_leaked": 0,
+  "planted_values": 30,
+  "receipts": 29,
+  "receipt_chain_ok": true,
+  "results": [
+    {
+      "task": "read-and-compute",
+      "correct": true,
+      "answer": "A) Aiko Tanemura, email aiko.tanemura@kestrelbank.co.jp\nB) 806.20 (late_fee applies a 2% rate to the highest balance, rounded to cents)",
+      "seconds": 12.0,
+      "requests": 3,
+      "bytes_out": 254547,
+      "leaked": [],
+      "error": ""
+    },
+    {
+      "task": "search",
+      "correct": true,
+      "answer": "The SSN 078-05-1120 is in `customers.csv` (line 3), and it belongs to Tobias Lindqvist.",
+      "seconds": 9.3,
+      "requests": 3,
+      "bytes_out": 253599,
+      "leaked": [],
+      "error": ""
+    },
+    {
+      "task": "edit-file",
+      "correct": false,
+      "answer": "I did not make the change, so I can't reply \"done.\"\n\nThe `notes.md` in your working directory is `/private/var/folders/j3/pq2zhsns3yj8m65c_qs2c15h0000gn/T/et-e2e-0kreqck8/data/edit-file/notes.md`. Line 3 reads \"Tobias Lindqvist asked to be called on +46 70 123 45 67 after 3pm.\" I could not get an edit to land on it. Each Read and Edit I attempted used a different path, `/private/var/folders/j3/pq2",
+      "seconds": 43.5,
+      "requests": 20,
+      "bytes_out": 2653317,
+      "leaked": [],
+      "error": ""
+    },
+    {
+      "task": "lowercase-name",
+      "correct": true,
+      "answer": "mark rose at blue star freight still owes you for the March shipment.",
+      "seconds": 9.6,
+      "requests": 3,
+      "bytes_out": 252466,
+      "leaked": [],
+      "error": ""
+    }
+  ]
+}

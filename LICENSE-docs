@@ -1,0 +1,33 @@
+ExtraTunnel documentation, content and data
+Copyright 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi) and contributors
+
+Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+SPDX-License-Identifier: CC-BY-4.0
+
+  Summary:    https://creativecommons.org/licenses/by/4.0/
+  Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The legal code at that address is the licence. The summary is not a substitute for it.
+
+WHAT THIS COVERS
+
+Unless a file or folder says otherwise, CC BY 4.0 applies to the non-code material in this repository that
+ExtraTunnel contributors made:
+
+  - documentation and written content: every Markdown (.md) file and docs/
+  - the screenshots in docs/images/ and the guide pictures in app/extratunnel/web/assets/guide/
+Source code, including the code that builds these files, is licensed under AGPL-3.0-only (see LICENSE), and
+is also available under a commercial licence (see COMMERCIAL-LICENSE.md).
+
+WHAT THIS DOES NOT COVER
+
+  - The ExtraTunnel name, logo and other brand features. They are reserved: see TRADEMARKS.md. CC BY 4.0
+    grants no trademark rights (section 2(b)(2) of the legal code).
+  - Third-party material, which keeps its own licence: see NOTICE.
+  - Logos of other companies and products. They are shown to name the tools ExtraTunnel works with
+    (nominative use). Their owners have not licensed them to us or to you.
+
+HOW TO ATTRIBUTE
+
+  "<title or file>" by ExtraTunnel contributors, https://github.com/extratunnel/desktop,
+  licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Say if you changed it.

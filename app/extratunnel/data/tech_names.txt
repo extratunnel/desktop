@@ -1,0 +1,21 @@
+# Names of well-known public software, formats and services. In smart mode these are
+# treated as public vocabulary even where a surname list or a missing dictionary
+# entry would otherwise seal them. Strict mode ignores this file.
+# Written for this project; no third-party source.
+ansible apache arduino aurora aws azure babel bazel bitbucket bootstrap bun caddy cassandra celery chrome chromium circleci
+clang claude clickhouse cloudflare cloudwatch cobol codex consul copilot cpython cypress dart datadog debian deno django
+docker dynamodb eclipse elastic elasticsearch electron elixir envoy erlang eslint etcd excel express fastapi fedora firebase
+firefox flask flink flutter fortran gcc gcp gemini git github gitlab golang gradle grafana graphql grpc gunicorn hadoop haproxy
+haskell helm heroku hibernate homebrew huggingface istio jakarta java javascript jaeger jenkins jest jira julia junit
+jupyter kafka keras kibana kotlin kubernetes lambda laravel linux llvm logstash lua lucene macos mariadb markdown matlab
+matplotlib maven memcached mercurial mongo mongodb mysql neo4j netlify nextjs nginx node nodejs nomad numpy nvidia oauth
+objc okta onnx openai openapi opensearch openssl openshift oracle pandas perl php playwright podman postgres postgresql
+postman powershell prettier prisma prometheus puppet pydantic pypi pytest python pytorch qt rabbitmq rails raspberry react
+redis redshift redux rollup ruby rust safari salesforce sass scala scikit scipy selenium sentry sklearn slack snowflake
+solr spark splunk spring sqlalchemy sqlite sqlserver stripe supabase svelte swagger swift tailwind tensorflow terraform
+tomcat travis twilio typescript ubuntu unity uvicorn vagrant vault vercel vim vite vscode vue webpack windows wordpress
+xcode yarn zookeeper zsh anthropic google microsoft amazon apple meta mozilla oracle ibm intel amd arm cisco adobe
+gpt llm bert sonnet opus haiku mistral llama ollama langchain pinecone weaviate chroma dask ray airflow dbt kinesis
+athena glue ecs eks ec2 s3 rds sqs sns iam emr vpc cdn gke aks bigquery pubsub dataflow firestore
+max min dev ram rom gem lib tom ant pip cargo hugo jekyll gatsby nuxt remix astro
+li ul ol td tr th tbody thead tfoot div span nav img svg href alt na nan dom css html body textarea

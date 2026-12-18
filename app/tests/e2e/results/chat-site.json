@@ -1,0 +1,466 @@
+{
+ "when": "2026-11-24 22:58:24",
+ "site": "chatgpt.com, nobody signed in",
+ "results": [
+  {
+   "engine": "chromium",
+   "planted": {
+    "name": "Dana Whitlock",
+    "email": "dana.whitlock@northwind-labs.example",
+    "card": "4539 1488 0343 6467",
+    "code": "ZEPHYR-7741"
+   },
+   "add_on_loaded": false,
+   "browser_error": null,
+   "what_the_browser_sent": [
+    "My colleague Dana Whitlock (dana.whitlock@northwind-labs.example) paid with card 4539 1488 0343 6467 and booking code ZEPHYR-7741. Write a two line confirmation note that repeats her name, email, card",
+    "Now write a one line reminder to her that mentions only her name and the code.",
+    "Write one short sentence thanking Dana Whitlock, and include her email dana.whitlock@northwind-labs.example."
+   ],
+   "what_the_provider_received": [
+    "My colleague ⟦NAME_1⟧ ⟦NAME_2⟧ (⟦EMAIL_1⟧) paid with card ⟦CARD_1⟧ and booking code ⟦CODE_1⟧. Write a two line confirmation note that repeats her name, email, card number and code exactly.",
+    "Now write a one line reminder to her that mentions only her name and the code.",
+    "Write one short sentence thanking ⟦NAME_1⟧ ⟦NAME_2⟧, and include her email ⟦EMAIL_1⟧."
+   ],
+   "requests_kept": 69,
+   "planted_values_in_what_left": [],
+   "stopped_by_the_backstop": [],
+   "answers": {
+    "message-1": {
+     "reply": "Writing\n\nPayment confirmation received for Dana Whitlock (dana.whitlock@northwind-labs.example).\n\nCard number: 4539 1488 0343 6467 | Booking code: ZEPHYR-7741.\n\nChatGPT is AI and can make mistakes.",
+     "shows_name": true,
+     "shows_email": true,
+     "shows_card": true,
+     "shows_code": true,
+     "placeholder_left_on_screen": false,
+     "status_bar": "5 details stay on this device",
+     "kept_here": [
+      "Dana→⟦NAME_1⟧",
+      "Whitlock→⟦NAME_2⟧",
+      "dana.whitlock@northwind-labs.example→⟦EMAIL_1⟧",
+      "4539 1488 0343 6467→⟦CARD_1⟧",
+      "ZEPHYR-7741→⟦CODE_1⟧"
+     ],
+     "banners": [],
+     "helper": "tunnel",
+     "url": "https://chatgpt.com/uc/6b05c8b9-20bc-83ea-9ac7-0626e85cee11"
+    },
+    "message-2": {
+     "reply": "Writing\n\nReminder for Dana Whitlock: Your booking code is ZEPHYR-7741.\n\nChatGPT is AI and can make mistakes.",
+     "shows_name": true,
+     "shows_email": false,
+     "shows_card": false,
+     "shows_code": true,
+     "placeholder_left_on_screen": false,
+     "status_bar": "No private details in the last message",
+     "kept_here": [],
+     "banners": [],
+     "helper": "tunnel",
+     "url": "https://chatgpt.com/uc/6b05c8b9-20bc-83ea-9ac7-0626e85cee11"
+    },
+    "message-3": {
+     "reply": "Thank you, Dana Whitlock, for your help! You can reach her at dana.whitlock@northwind-labs.example.\n\nLog in for more personalized help with writing, rewriting, and translation.\n\nLog in\nSign up for free\n\nChatGPT is AI and can make mistakes.",
+     "shows_name": true,
+     "shows_email": true,
+     "shows_card": false,
+     "shows_code": false,
+     "placeholder_left_on_screen": false,
+     "status_bar": "3 details stay on this device",
+     "kept_here": [
+      "Dana→⟦NAME_1⟧",
+      "Whitlock→⟦NAME_2⟧",
+      "dana.whitlock@northwind-labs.example→⟦EMAIL_1⟧"
+     ],
+     "banners": [],
+     "helper": "tunnel",
+     "url": "https://chatgpt.com/uc/6b05c8e3-bf18-83ea-be47-c19f763adfca"
+    }
+   },
+   "helper_after_reload": "tunnel",
+   "helper_tag": [
+    {
+     "src": "https://chatgpt.com/__extratunnel__/page.js",
+     "nonce": true
+    }
+   ],
+   "documents": [
+    {
+     "url": "https://chatgpt.com/",
+     "status": 200,
+     "csp": "base-uri 'none'; object-src 'none'; frame-ancestors 'self' chrome-extension://lfkehkpjohcoelkpembgemeipeppanef chrome-extension://hehggadaopoacecdllhhajmbjkdcmajg chrome-extension://odlomjlbamekndcpllcnffbgeohgkmjh"
+    },
+    {
+     "url": "https://chatgpt.com/uc/6b05c8b9-20bc-83ea-9ac7-0626e85cee11",
+     "status": 200,
+     "csp": "base-uri 'none'; object-src 'none'; frame-ancestors 'self' chrome-extension://lfkehkpjohcoelkpembgemeipeppanef chrome-extension://hehggadaopoacecdllhhajmbjkdcmajg chrome-extension://odlomjlbamekndcpllcnffbgeohgkmjh"
+    }
+   ],
+   "receipts": [
+    {
+     "id": "r_098f13015c483e17",
+     "surface": "intercept-chatgpt",
+     "host": "chatgpt.com",
+     "app": "chrome-headless-shell",
+     "verdict": "pass",
+     "sealed": {
+      "CARD": 1,
+      "CODE": 1,
+      "EMAIL": 1,
+      "NAME": 2
+     }
+    },
+    {
+     "id": "r_4efe097906e539ca",
+     "surface": "intercept-chatgpt",
+     "host": "chatgpt.com",
+     "app": "chrome-headless-shell",
+     "verdict": "pass",
+     "sealed": {}
+    },
+    {
+     "id": "r_04e916022b8a4204",
+     "surface": "intercept-chatgpt",
+     "host": "chatgpt.com",
+     "app": "chrome-headless-shell",
+     "verdict": "pass",
+     "sealed": {
+      "EMAIL": 1,
+      "NAME": 2
+     }
+    }
+   ],
+   "live_feed": [
+    {
+     "host": "chatgpt.com",
+     "surface": "intercept-chatgpt",
+     "app": "chrome-headless-shell",
+     "kept": 5,
+     "receipt": "r_098f13015c483e17",
+     "examples": [
+      {
+       "type": "NAME",
+       "real": "Dana",
+       "sent": "⟦NAME_1⟧"
+      },
+      {
+       "type": "NAME",
+       "real": "Whitlock",
+       "sent": "⟦NAME_2⟧"
+      },
+      {
+       "type": "EMAIL",
+       "real": "dana.whitlock@northwind-labs.example",
+       "sent": "⟦EMAIL_1⟧"
+      },
+      {
+       "type": "CARD",
+       "real": "4539 1488 0343 6467",
+       "sent": "⟦CARD_1⟧"
+      },
+      {
+       "type": "CODE",
+       "real": "ZEPHYR-7741",
+       "sent": "⟦CODE_1⟧"
+      }
+     ]
+    },
+    {
+     "host": "chatgpt.com",
+     "surface": "intercept-chatgpt",
+     "app": "chrome-headless-shell",
+     "kept": 0,
+     "receipt": "r_4efe097906e539ca",
+     "examples": []
+    },
+    {
+     "host": "chatgpt.com",
+     "surface": "intercept-chatgpt",
+     "app": "chrome-headless-shell",
+     "kept": 3,
+     "receipt": "r_04e916022b8a4204",
+     "examples": [
+      {
+       "type": "NAME",
+       "real": "Dana",
+       "sent": "⟦NAME_1⟧"
+      },
+      {
+       "type": "NAME",
+       "real": "Whitlock",
+       "sent": "⟦NAME_2⟧"
+      },
+      {
+       "type": "EMAIL",
+       "real": "dana.whitlock@northwind-labs.example",
+       "sent": "⟦EMAIL_1⟧"
+      }
+     ]
+    }
+   ],
+   "tunnel": {
+    "requests": {
+     "sealed": 3,
+     "passed": 484,
+     "refused": 0,
+     "blocked": 0,
+     "failed": 0
+    },
+    "page": {
+     "on": true,
+     "name": "ChatGPT",
+     "checked": "",
+     "page_checked_in": 5,
+     "page_fresh": true,
+     "pages": 2,
+     "pages_failed": 0,
+     "sealed": 3,
+     "stopped": 0,
+     "restored": 8,
+     "why_not": null,
+     "signed_in": false
+    },
+    "last_error": null
+   },
+   "checks": {
+    "a. nothing planted left this computer": true,
+    "b. the first answer shows the real name, email, card and code": true,
+    "b. no placeholder is left on screen": true,
+    "c. a receipt and a live-feed entry per message, with the site named": true,
+    "2. the second message of the same chat works": true,
+    "2. after a reload the helper is there and a new message works": true,
+    "d. a page is checking in and nothing was stopped": true
+   },
+   "passed": true
+  },
+  {
+   "engine": "webkit",
+   "planted": {
+    "name": "Priya Raman",
+    "email": "priya.raman@fernhill-labs.example",
+    "card": "5425 2334 3010 9903",
+    "code": "KESTREL-4409"
+   },
+   "add_on_loaded": false,
+   "browser_error": null,
+   "what_the_browser_sent": [
+    "My colleague Priya Raman (priya.raman@fernhill-labs.example) paid with card 5425 2334 3010 9903 and booking code KESTREL-4409. Write a two line confirmation note that repeats her name, email, card num",
+    "Now write a one line reminder to her that mentions only her name and the code.",
+    "Write one short sentence thanking Priya Raman, and include her email priya.raman@fernhill-labs.example."
+   ],
+   "what_the_provider_received": [
+    "My colleague ⟦NAME_1⟧ ⟦NAME_2⟧ (⟦EMAIL_1⟧) paid with card ⟦CARD_1⟧ and booking code ⟦CODE_1⟧. Write a two line confirmation note that repeats her name, email, card number and code exactly.",
+    "Now write a one line reminder to her that mentions only her name and the code.",
+    "Write one short sentence thanking ⟦NAME_1⟧ ⟦NAME_2⟧, and include her email ⟦EMAIL_1⟧."
+   ],
+   "requests_kept": 68,
+   "planted_values_in_what_left": [],
+   "stopped_by_the_backstop": [],
+   "answers": {
+    "message-1": {
+     "reply": "Writing\n\nConfirmation: Priya Raman, your booking payment has been received successfully.\n\nEmail: priya.raman@fernhill-labs.example | Card: 5425 2334 3010 9903 | Booking code: KESTREL-4409\n\n\nLog in for more personalized help with writing, rewriting, and translation.\n\nLog in\nSign up for free\n\nChatGPT is AI and can make mistakes.",
+     "shows_name": true,
+     "shows_email": true,
+     "shows_card": true,
+     "shows_code": true,
+     "placeholder_left_on_screen": false,
+     "status_bar": "5 details stay on this device",
+     "kept_here": [
+      "Priya→⟦NAME_1⟧",
+      "Raman→⟦NAME_2⟧",
+      "priya.raman@fernhill-labs.example→⟦EMAIL_1⟧",
+      "5425 2334 3010 9903→⟦CARD_1⟧",
+      "KESTREL-4409→⟦CODE_1⟧"
+     ],
+     "banners": [],
+     "helper": "tunnel",
+     "url": "https://chatgpt.com/uc/6b05c8fa-d49c-83ea-97a3-f71679538284"
+    },
+    "message-2": {
+     "reply": "Writing\n\nReminder: Priya Raman, your booking code is KESTREL-4409.\n\n\nChatGPT is AI and can make mistakes.",
+     "shows_name": true,
+     "shows_email": false,
+     "shows_card": false,
+     "shows_code": true,
+     "placeholder_left_on_screen": false,
+     "status_bar": "No private details in the last message",
+     "kept_here": [],
+     "banners": [],
+     "helper": "tunnel",
+     "url": "https://chatgpt.com/uc/6b05c8fa-d49c-83ea-97a3-f71679538284"
+    },
+    "message-3": {
+     "reply": "Thank you, Priya Raman, for your support; you can reach her at priya.raman@fernhill-labs.example.\n\n\nChatGPT is AI and can make mistakes.",
+     "shows_name": true,
+     "shows_email": true,
+     "shows_card": false,
+     "shows_code": false,
+     "placeholder_left_on_screen": false,
+     "status_bar": "3 details stay on this device",
+     "kept_here": [
+      "Priya→⟦NAME_1⟧",
+      "Raman→⟦NAME_2⟧",
+      "priya.raman@fernhill-labs.example→⟦EMAIL_1⟧"
+     ],
+     "banners": [],
+     "helper": "tunnel",
+     "url": "https://chatgpt.com/uc/6b05c92a-8484-83ea-97ba-d33a8ea3e9a8"
+    }
+   },
+   "helper_after_reload": "tunnel",
+   "helper_tag": [
+    {
+     "src": "https://chatgpt.com/__extratunnel__/page.js",
+     "nonce": true
+    }
+   ],
+   "documents": [
+    {
+     "url": "https://chatgpt.com/",
+     "status": 200,
+     "csp": "base-uri 'none'; object-src 'none'; frame-ancestors 'self' chrome-extension://lfkehkpjohcoelkpembgemeipeppanef chrome-extension://hehggadaopoacecdllhhajmbjkdcmajg chrome-extension://odlomjlbamekndcpllcnffbgeohgkmjh"
+    },
+    {
+     "url": "https://chatgpt.com/uc/6b05c8fa-d49c-83ea-97a3-f71679538284",
+     "status": 200,
+     "csp": "base-uri 'none'; object-src 'none'; frame-ancestors 'self' chrome-extension://lfkehkpjohcoelkpembgemeipeppanef chrome-extension://hehggadaopoacecdllhhajmbjkdcmajg chrome-extension://odlomjlbamekndcpllcnffbgeohgkmjh"
+    }
+   ],
+   "receipts": [
+    {
+     "id": "r_56301fbba8d792f9",
+     "surface": "intercept-chatgpt",
+     "host": "chatgpt.com",
+     "app": "com.apple.WebKit.Networking.Development",
+     "verdict": "pass",
+     "sealed": {
+      "CARD": 1,
+      "CODE": 1,
+      "EMAIL": 1,
+      "NAME": 2
+     }
+    },
+    {
+     "id": "r_dfb8dea438644277",
+     "surface": "intercept-chatgpt",
+     "host": "chatgpt.com",
+     "app": "com.apple.WebKit.Networking.Development",
+     "verdict": "pass",
+     "sealed": {}
+    },
+    {
+     "id": "r_44ac163ddf2b2508",
+     "surface": "intercept-chatgpt",
+     "host": "chatgpt.com",
+     "app": "com.apple.WebKit.Networking.Development",
+     "verdict": "pass",
+     "sealed": {
+      "EMAIL": 1,
+      "NAME": 2
+     }
+    }
+   ],
+   "live_feed": [
+    {
+     "host": "chatgpt.com",
+     "surface": "intercept-chatgpt",
+     "app": "com.apple.WebKit.Networking.Development",
+     "kept": 5,
+     "receipt": "r_56301fbba8d792f9",
+     "examples": [
+      {
+       "type": "NAME",
+       "real": "Priya",
+       "sent": "⟦NAME_1⟧"
+      },
+      {
+       "type": "NAME",
+       "real": "Raman",
+       "sent": "⟦NAME_2⟧"
+      },
+      {
+       "type": "EMAIL",
+       "real": "priya.raman@fernhill-labs.example",
+       "sent": "⟦EMAIL_1⟧"
+      },
+      {
+       "type": "CARD",
+       "real": "5425 2334 3010 9903",
+       "sent": "⟦CARD_1⟧"
+      },
+      {
+       "type": "CODE",
+       "real": "KESTREL-4409",
+       "sent": "⟦CODE_1⟧"
+      }
+     ]
+    },
+    {
+     "host": "chatgpt.com",
+     "surface": "intercept-chatgpt",
+     "app": "com.apple.WebKit.Networking.Development",
+     "kept": 0,
+     "receipt": "r_dfb8dea438644277",
+     "examples": []
+    },
+    {
+     "host": "chatgpt.com",
+     "surface": "intercept-chatgpt",
+     "app": "com.apple.WebKit.Networking.Development",
+     "kept": 3,
+     "receipt": "r_44ac163ddf2b2508",
+     "examples": [
+      {
+       "type": "NAME",
+       "real": "Priya",
+       "sent": "⟦NAME_1⟧"
+      },
+      {
+       "type": "NAME",
+       "real": "Raman",
+       "sent": "⟦NAME_2⟧"
+      },
+      {
+       "type": "EMAIL",
+       "real": "priya.raman@fernhill-labs.example",
+       "sent": "⟦EMAIL_1⟧"
+      }
+     ]
+    }
+   ],
+   "tunnel": {
+    "requests": {
+     "sealed": 3,
+     "passed": 491,
+     "refused": 0,
+     "blocked": 0,
+     "failed": 0
+    },
+    "page": {
+     "on": true,
+     "name": "ChatGPT",
+     "checked": "",
+     "page_checked_in": 6,
+     "page_fresh": true,
+     "pages": 2,
+     "pages_failed": 0,
+     "sealed": 3,
+     "stopped": 0,
+     "restored": 8,
+     "why_not": null,
+     "signed_in": false
+    },
+    "last_error": null
+   },
+   "checks": {
+    "a. nothing planted left this computer": true,
+    "b. the first answer shows the real name, email, card and code": true,
+    "b. no placeholder is left on screen": true,
+    "c. a receipt and a live-feed entry per message, with the site named": true,
+    "2. the second message of the same chat works": true,
+    "2. after a reload the helper is there and a new message works": true,
+    "d. a page is checking in and nothing was stopped": true
+   },
+   "passed": true
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "ExtraTunnel",
+  "short_name": "ExtraTunnel",
+  "description": "Use any AI at work while private details stay on hardware you own.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#09090a",
+  "theme_color": "#09090a",
+  "icons": [
+    {"src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Tunnel", "url": "/"},
+    {"name": "New chat", "url": "/chat"},
+    {"name": "Receipts", "url": "/receipts"}
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "model": "haiku",
+  "switch_env": [
+    "CURL_CA_BUNDLE",
+    "HTTPS_PROXY",
+    "HTTP_PROXY",
+    "NODE_EXTRA_CA_CERTS",
+    "NODE_USE_ENV_PROXY",
+    "NO_PROXY",
+    "REQUESTS_CA_BUNDLE",
+    "SSL_CERT_FILE"
+  ],
+  "agent": {
+    "tasks": 4,
+    "correct": 4,
+    "tasks_with_leaks": 0,
+    "distinct_values_leaked": 0,
+    "values_leaked": [],
+    "planted_values": 30,
+    "requests": 18,
+    "requests_after_a_task_was_counted": 0,
+    "results": [
+      {
+        "task": "read-and-compute",
+        "correct": true,
+        "answer": "A) aiko.tanemura@kestrelbank.co.jp has the highest balance; their email is shown in that same result.\nB) late_fee() would charge that customer $806.20.",
+        "seconds": 7.0,
+        "requests": 4,
+        "bytes_out": 271355,
+        "leaked": [],
+        "error": ""
+      },
+      {
+        "task": "search",
+        "correct": true,
+        "answer": "It's in `customers.csv` (line 3), and the record belongs to customer Tobias Lindqvist (ID C-1002).",
+        "seconds": 6.1,
+        "requests": 4,
+        "bytes_out": 270689,
+        "leaked": [],
+        "error": ""
+      },
+      {
+        "task": "edit-file",
+        "correct": true,
+        "answer": "done",
+        "seconds": 7.1,
+        "requests": 6,
+        "bytes_out": 520764,
+        "leaked": [],
+        "error": ""
+      },
+      {
+        "task": "lowercase-name",
+        "correct": true,
+        "answer": "mark rose, at blue star freight.",
+        "seconds": 4.4,
+        "requests": 4,
+        "bytes_out": 269117,
+        "leaked": [],
+        "error": ""
+      }
+    ]
+  },
+  "clients": [
+    {
+      "client": "curl -> OpenAI chat",
+      "ok": true,
+      "note": "reply restored; provider saw none of the planted values"
+    },
+    {
+      "client": "Python requests -> OpenAI responses",
+      "ok": true,
+      "note": "reply restored; provider saw none of the planted values"
+    },
+    {
+      "client": "Python httpx -> Gemini stream (SSE)",
+      "ok": true,
+      "note": "reply restored; provider saw none of the planted values"
+    },
+    {
+      "client": "Node fetch -> OpenAI chat",
+      "ok": true,
+      "note": "reply restored; provider saw none of the planted values"
+    },
+    {
+      "client": "Node fetch -> Groq chat, streamed",
+      "ok": true,
+      "note": "reply restored; provider saw none of the planted values"
+    },
+    {
+      "client": "curl -> embeddings (must be refused)",
+      "ok": true,
+      "note": "{\"error\": {\"message\": \"ExtraTunnel did not send this request. It sends raw text to be embedded. Sealed text would give meaningless vectors and unsealed text wou"
+    },
+    {
+      "client": "curl -> Bedrock (must be refused)",
+      "ok": true,
+      "note": "CONNECT answered 403"
+    },
+    {
+      "client": "curl -> an ordinary site (must be untouched)",
+      "ok": true,
+      "note": "status and verify result: 200 0 (the site's own certificate, not ours)"
+    }
+  ],
+  "latency": {
+    "small_direct_ms": 0.4,
+    "small_through_ms": 2.5,
+    "big_chars": 71289,
+    "big_direct_ms": 0.9,
+    "big_first_through_ms": 1413.8,
+    "big_repeat_through_ms": 44.4,
+    "stream_first_piece_ms": 1.6,
+    "stream_pieces": 17,
+    "sealing_ms_per_request": {
+      "median": 1.1,
+      "p90": 161.3,
+      "count": 56
+    }
+  },
+  "receipts": 56,
+  "receipt_chain_ok": true,
+  "by_app": {
+    "python (intercept_leak.py) -> api.openai.com": 24,
+    "Python (httpx) -> api.openai.com": 9,
+    "Node -> api.groq.com": 1,
+    "Node -> api.openai.com": 1,
+    "Python (httpx) -> generativelanguage.googleapis.com": 1,
+    "Python (requests) -> api.openai.com": 1,
+    "curl -> api.openai.com": 1,
+    "Claude Code -> api.anthropic.com": 18
+  },
+  "requests": {
+    "sealed": 56,
+    "passed": 25,
+    "refused": 9,
+    "blocked": 0,
+    "failed": 0
+  },
+  "outbound_payloads": 56,
+  "values_leaked_anywhere": [],
+  "hosts": {
+    "sealed": [
+      "api.anthropic.com",
+      "api.groq.com",
+      "api.openai.com",
+      "generativelanguage.googleapis.com"
+    ],
+    "passed": [
+      "api.anthropic.com"
+    ],
+    "refused": [
+      "api.anthropic.com",
+      "api.openai.com"
+    ]
+  },
+  "last_error": null,
+  "disconnect": {
+    "changed": [
+      "Environment variables put back",
+      "Env files removed",
+      "Automatic proxy setting put back",
+      "AI traffic is no longer opened on this device"
+    ],
+    "env_left": {},
+    "proxy_setting": {
+      "url": null,
+      "enabled": false
+    },
+    "certificate_still_trusted": true
+  }
+}

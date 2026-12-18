@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi)
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (privately)
+    url: https://github.com/extratunnel/desktop/security/advisories/new
+    about: Please don't open a public issue. Report it privately here, or email someet@extratunnel.ai (see SECURITY.md).
+  - name: Questions and ideas
+    url: https://github.com/extratunnel/desktop/discussions
+    about: Ask how something works, or share an idea before writing it up as a feature request.
+  - name: Commercial licence and enterprise questions
+    url: https://extratunnel.ai/contact-sales?utm_source=github&utm_medium=issues&utm_campaign=desktop
+    about: Licensing, support plans and deployments. Or email someet@extratunnel.ai.

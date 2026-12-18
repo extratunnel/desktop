@@ -1,0 +1,57 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi)
+name: Bug report
+description: Something in ExtraTunnel for Mac and Windows doesn't work as it should. (Security problems go to a private report, not here.)
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. **Please don't include real personal data, customer data, tokens or passwords** in this report, its logs or its screenshots; replace them with made-up values. A security problem goes to a [private report](https://github.com/extratunnel/desktop/security/advisories/new) instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release, or the commit if you built from source.
+      placeholder: "0.9.4, or commit abc1234"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Where it runs
+      placeholder: "MacBook Air M2, macOS 26 / Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Optional. Remove anything personal first.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the existing issues and this isn't one of them.
+          required: true
+        - label: This report contains no real personal data, credentials or tokens.
+          required: true

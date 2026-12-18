@@ -1,0 +1,12 @@
+Third-party word lists used by the prototype. Check each licence before any commercial use.
+
+en_US.dic, en_US.aff   LibreOffice dictionaries (github.com/LibreOffice/dictionaries, en/), SCOWL-derived, BSD/MIT-style
+en_GB.dic, en_GB.aff   LibreOffice dictionaries (same repository), LGPL
+en_50k.txt             hermitdave/FrequencyWords, OpenSubtitles 2018 word frequencies, content CC BY-SA 4.0
+first_names.txt        dominictarr/random-name (first-names.txt)
+surnames.txt           dominictarr/random-name (names.txt)
+
+Added for the product engine (app/):
+code_words.txt         programming vocabulary, written for this project (no third-party source)
+tech_names.txt         names of well-known public software and services, written for this project
+names_global.txt       compact worldwide given-name and surname list, compiled for this project from general knowledge

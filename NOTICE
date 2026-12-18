@@ -1,0 +1,79 @@
+ExtraTunnel for Mac and Windows
+Copyright (C) 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi)
+Contributions by other contributors are copyright their respective authors and licensed to ExtraTunnel
+under the Contributor Licence Agreement (CLA.md).
+
+https://extratunnel.ai  ·  https://github.com/extratunnel/desktop
+
+Source code is licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only; see
+LICENSE). This program is free software: you can redistribute it and/or modify it under the terms of the GNU
+Affero General Public License as published by the Free Software Foundation, version 3. It is distributed in the
+hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+
+The same code is also available under a commercial licence from ExtraTunnel, for organisations that can't
+follow the AGPL's terms; see COMMERCIAL-LICENSE.md or write to someet@extratunnel.ai.
+
+Documentation, content and data made by the contributors are licensed under CC BY 4.0 (see LICENSE-docs).
+The ExtraTunnel name, logo, Key and seal drawings are not licensed under either; see TRADEMARKS.md.
+
+-------------------------------------------------------------------------------------------------------------
+Third-party material included in this repository
+-------------------------------------------------------------------------------------------------------------
+Each item keeps its own licence. Dependencies that are downloaded at build time are not included here and
+keep their own licences; they are listed below so you can check them, and all of them were checked to be
+compatible with distributing this program under the AGPL-3.0.
+
+Included in this repository
+---------------------------
+
+Hunspell dictionaries from LibreOffice (app/extratunnel/data/)
+  en_US.dic, en_US.aff: derived from SCOWL by Kevin Atkinson and contributors, under its BSD/MIT-style
+  permissive licence.
+  en_GB.dic, en_GB.aff: by Kevin Atkinson, David Bartlett, Brian Kelk, Andrew Brown and Marco A.G. Pinto
+  (maintainer), under the GNU LGPL. These two data files stay under the LGPL; they are not relicensed under
+  the AGPL-3.0. Source: https://github.com/LibreOffice/dictionaries (folder en/).
+
+FrequencyWords, English 50k list (app/extratunnel/data/en_50k.txt)
+  By Hermit Dave, from OpenSubtitles 2018. Content licence: CC BY-SA 4.0. This file stays under CC BY-SA 4.0.
+  Source: https://github.com/hermitdave/FrequencyWords
+
+random-name (app/extratunnel/data/first_names.txt, surnames.txt)
+  By Dominic Tarr. MIT License. Source: https://github.com/dominictarr/random-name
+
+Apache ECharts (app/extratunnel/web/security/vendor/)
+  Copyright The Apache Software Foundation. Apache License 2.0. Licence and notice: ECHARTS-LICENSE.txt and
+  ECHARTS-NOTICE.txt in that folder.
+
+flag-icons (app/extratunnel/web/security/flags/)
+  Copyright (c) 2013 Panayiotis Lipiridis. MIT License. Licence text: LICENSE.txt in that folder.
+
+Map data (app/extratunnel/web/security/data/world.json, dots.json)
+  Derived from Natural Earth 1:110m (public domain), through world-atlas by Mike Bostock (ISC License).
+
+Simple Icons (product marks in app/extratunnel/web/assets/js/brand-icons.js)
+  CC0 1.0 for the icon data, https://simpleicons.org. The marks themselves are trademarks of their owners and
+  are shown only to name the products ExtraTunnel works with (nominative use).
+
+Inter (app/extratunnel/web/assets/fonts/, app/extratunnel/web/security/fonts/)
+  Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter). SIL Open Font License,
+  Version 1.1. Licence text: OFL.txt next to each copy.
+
+Downloaded at first launch, not included here
+---------------------------------------------
+
+  Name models from Hugging Face, into the data folder: Xenova/bert-base-NER-uncased (MIT, from
+  dslim/bert-base-NER-uncased) and gravitee-io/bert-small-pii-detection (Apache License 2.0).
+
+Downloaded at build time (PyPI), not included here; bundled into the built apps
+-------------------------------------------------------------------------------
+
+  FastAPI, Starlette, Pydantic, h11, openpyxl, keyring, mcp, pythonnet: MIT License.
+  Uvicorn, httpx, pypdf, segno, pyserial, numpy, pywebview: BSD licences.
+  cryptography, python-multipart, tokenizers: Apache License 2.0 (cryptography also BSD).
+  onnxruntime: MIT License (Microsoft).
+  certifi: Mozilla Public License 2.0 (the CA bundle, unmodified).
+  pystray (Windows tray, optional): GNU LGPL 3.0, used as a separate, replaceable library.
+  PyInstaller: GPL 2.0 with the bootloader exception, which allows distributing the built apps under any
+    licence. Inno Setup (Windows installer): Inno Setup License (permissive).
+  Tests only: pytest (MIT), pytest-asyncio (Apache License 2.0).

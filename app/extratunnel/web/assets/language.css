@@ -1,0 +1,34 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* SPDX-FileCopyrightText: 2026 ExtraTunnel (Someet Shende, Shivansh Dwivedi) */
+/* The Language screen. Loaded after app.css. Every colour is one of its tokens:
+   blue = the grammar, which the AI is given; orange = the Codebook, which stays on this device. */
+.lg .page-head h1{max-width:26ch}
+.lg-two{align-items:start}
+.lg-panel{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start}
+.lg-panel>p{margin:0;max-width:62ch}
+.lg-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px}
+.lg-head h2{display:flex;align-items:center;gap:9px}
+.lg-head h2 .ico{color:var(--accent)}
+pre.lg-text{white-space:pre-wrap;overflow-wrap:anywhere;max-height:min(52dvh,430px);background:var(--surface);font-size:.8125rem;line-height:1.75}
+.lg-text mark.h{font-size:1em}
+.lg-print{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding-top:12px;border-top:1px solid var(--seal-line)}
+.lg-kpis.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lg-kpis.kpis>div:nth-child(n){border-bottom:0;border-right:1px solid var(--line);padding:13px 14px}
+.lg-kpis.kpis>div:last-child{border-right:0}
+.lg-kpis.kpis b{font-size:clamp(1.5rem,1.1rem + 1.4vw,2rem)}
+.lg-kpis.kpis span{align-items:flex-start;font-size:.75rem}
+.lg-facts{gap:6px 18px}
+.lg-browse{padding-top:14px;border-top:1px solid var(--raw-line)}
+.lg-browse select{min-height:38px;font-size:.875rem;padding-block:4px}
+.lg-book{max-height:340px;overflow:auto}
+.lg-book .tbl th{position:sticky;top:0;z-index:1}
+.lg-book .tbl th,.lg-book .tbl td{padding:9px 12px}
+.lg-book mark{white-space:normal;overflow-wrap:anywhere}
+.lg .lbl{font-size:.75rem;color:var(--muted);font-weight:500}
+.lg textarea{min-height:76px;font-size:.9375rem}
+
+@media (max-width:760px){
+  .lg-kind{display:none}
+  .lg-kpis.kpis>div:nth-child(n){padding:12px 10px}
+  .lg-book .tbl th,.lg-book .tbl td{padding:8px 9px}
+}

@@ -1,0 +1,46 @@
+# Programming and data-format vocabulary that is public in every mode.
+# Keywords, built-ins, common abbreviations. None of these is a personal name.
+# Written for this project; no third-party source.
+abs abstract accessor addr admin ajax alloc amd64 ansi api apis app apps arg args argc argv arm64 array arrays ascii assert async
+atexit attr attrs auth authn authz autocommit autoescape autofill autoload autoscale avg await backend backends backoff
+backtick backtrace base64 basename bash bcrypt benchmark bigint bin binary bitmap bitrate bitwise blob bool boolean bootstrap
+breakpoint btn buf buffer bugfix builtin builtins bytearray bytecode byte bytes cacheable callable callback callbacks camelcase
+cd cdn cert certs cfg changelog char chars charset checkbox checksum chmod chown chunk chunks ci cidr cli clob clone cmd cmds
+codebase codec codegen col cols config configs conf const constructor contextmanager cookie cookies coroutine cors cpu cpus
+cron crontab crud csrf css csv ctx ctor ctrl cuda curl cwd daemon dataclass dataclasses dataframe dataset datasets datastore
+datatype datetime db dbs ddl deallocate debounce debug debugger decl decode decoder decorator deduplicate def default defaults
+defer deinit del delim deps dequeue deref desc deserialize dest destructor dev devops dict dicts diff dir dirname dirs dll dml
+dns doc docs docstring dom dropdown dst dto dtype dtypes dunder elif elem elems else endif endpoint endpoints enqueue enum enums
+env envs eof eol epoch epsilon err errno errs etag eval exe exec exif expr extern failover fallback favicon fd fifo filename
+filenames filepath filesystem fmt fn foo bar baz qux foreach formatter fp fps frontend frontends fstring func funcs functools
+gc getattr getenv getter getters gid github gitignore glob globals goroutine goto gpu gpus grep grpc gui guid gzip handler
+handlers hardcode hardcoded hash hashable hashmap hashes hasattr hdr healthcheck heapq hex hmac homepage hostname hostnames
+hotfix href html http https hw iam ico idempotent idx iface ifdef ifndef iframe img impl impls import imports incr indexof
+infile init initializer inline inode inplace instanceof int int8 int16 int32 int64 integer interop intersect io iops ip ipc
+ips ipv4 ipv6 isinstance iso iter iterable iterator itertools javascript jit jpeg jpg js json jsonl jsx jwt kb kbps keepalive
+kernel keygen keypair keystore keyword keywords kv kwarg kwargs lambda lan latin1 len lexer lhs lib libs lifecycle lifo linter
+linux localhost lockfile log logfile logger logging login logout lookup lookups loopback lru lsb lstrip ltrim macos macro
+macros makefile malloc mapper markdown matcher max mb mbps md md5 memcpy memoize metadata metaclass microservice microservices
+middleware mime min minify mixin mkdir mock mocks modal monorepo msb msg msgs mtime mutable mutex mv namespace namespaces nan
+nav navbar nbsp ncurses ndarray newline nil nonce noop nop notnull npm ns null nullable num nums oauth obj objs ok onclick
+onchange onload onnx oom op opcode ops opt optimizer opts orm os outfile overload param params parser passthrough passwd
+payload payloads pdf perf pid pip pipenv pkg pkgs placeholder plaintext plugin plugins png pointer polyfill popen postfix
+posix pragma pre prefetch preprocess preprocessor prepend printf println proc proto protobuf proxy ptr pubkey pwd px py pyc
+pydantic pytest qa qps queryset rand randint rb rbac readme readonly realloc rebase recv redirect ref refactor refs regex
+regexp regexes rehash reindex relu rem render renderer repl repo repos repr req reqs resize resolver resp rest ret retries
+rgb rgba rhs rm rmdir rollback rollout rootfs rpc rstrip rsync rtrim runtime runtimes rw rx sandbox scaffold schema schemas
+scp sdk sed segfault semver serializer serialize servlet setattr setter setters setup sftp sha sha1 sha256 sha512 shader
+shebang shl shr sigint sigkill sigterm signup singleton sizeof sitemap sla smtp snakecase snapshot socket sockets sprintf
+sql sqlite src ssh ssl sso stderr stdin stdio stdlib stdout stmt str strcmp strftime stringify strlen strptime struct structs
+stylesheet subclass subdir subdomain submodule subnet subprocess substr substring sudo suffix sum svg swap symlink sync
+syntax sys sysadmin syscall tbd tcp teardown templating temp testcase textarea tf timedelta timeout timeouts timestamp
+timestamps timezone tinyint tls tmp todo tokenizer tokenize tooltip tostring touch traceback transpile trie trim truthy tsv
+tsx ttl tty tuple tuples txt typedef typeof typescript udp ui uid uint uint8 uint16 uint32 uint64 ul unary undef undefined
+unicode uninstall unittest unix unmarshal unset unsigned untracked upsert uri uris url urls usr utc utf utf8 util utils uuid
+uuids ux val validator validators vals var varchar vars vcs vec venv verbose virtualenv vm void vpc vpn wasm webhook webhooks
+webpack websocket websockets whitelist whitespace wildcard workdir wsgi www xhr xml xor xpath xss yaml yml zfill zip zlib
+zsh nginx stdout io gb ms sec secs ns kib mib gib tib hz khz mhz kwh rpm vcpu
+elif endif esac fi nohup xargs awk chgrp tar gunzip unzip wget ifconfig netstat traceroute systemctl journalctl kubectl
+dockerfile cmake autoconf stdint iostream cstdio stdexcept nullptr noexcept constexpr typename decltype sizeof
+upto dedupe dedup unicode i18n l10n a11y k8s e2e p50 p90 p95 p99 2fa mfa otp crlf lf
+postgres postgresql mysql mongodb redis amqp jdbc odbc sqlserver mssql ldap ldaps imap pop3 nfs smb gs wss ws file mailto

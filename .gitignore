@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+app/uv.lock
+
+# Desktop builds
+desktop/dist/
+desktop/build/
+desktop/verification/
+desktop/icons/preview.png
+
+# The browser extension, when cloned in to be bundled (see README)
+/extension/
+
+# Brand sources downloaded by app/scripts/fetch_brand_sources.py
+app/scripts/brand-sources/
+
+# Node (web tests need none installed)
+node_modules/
+
+# Local data and secrets: never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

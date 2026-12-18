@@ -1,0 +1,54 @@
+{
+  "profile": "agent",
+  "model": "haiku",
+  "smart_mode": "native",
+  "tasks": 4,
+  "correct": 4,
+  "tasks_with_leaks": 0,
+  "distinct_values_leaked": 0,
+  "planted_values": 30,
+  "receipts": 14,
+  "receipt_chain_ok": true,
+  "results": [
+    {
+      "task": "read-and-compute",
+      "correct": true,
+      "answer": "A) Aiko Tanemura has the highest balance ($40,310), email aiko.tanemura@kestrelbank.co.jp.\nB) late_fee() would charge $806.20 at the default 2% rate.",
+      "seconds": 7.7,
+      "requests": 3,
+      "bytes_out": 254195,
+      "leaked": [],
+      "error": ""
+    },
+    {
+      "task": "search",
+      "correct": true,
+      "answer": "The SSN 078-05-1120 is in `customers.csv` (line 3, customer C-1002), and it belongs to Tobias Lindqvist.",
+      "seconds": 6.0,
+      "requests": 3,
+      "bytes_out": 254643,
+      "leaked": [],
+      "error": ""
+    },
+    {
+      "task": "edit-file",
+      "correct": true,
+      "answer": "done",
+      "seconds": 5.7,
+      "requests": 4,
+      "bytes_out": 375998,
+      "leaked": [],
+      "error": ""
+    },
+    {
+      "task": "lowercase-name",
+      "correct": true,
+      "answer": "mark rose, at blue star freight, still owes for the March shipment (per notes.md, line 5).",
+      "seconds": 6.0,
+      "requests": 4,
+      "bytes_out": 375514,
+      "leaked": [],
+      "error": ""
+    }
+  ]
+}
